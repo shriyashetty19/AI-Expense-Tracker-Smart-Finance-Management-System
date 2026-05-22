@@ -1,0 +1,115 @@
+{
+  "expenses": [
+    {
+      "amount": 50,
+      "category": "Food",
+      "date": "2026-04-03",
+      "notes": "Evening Snacks",
+      "_id": "1775247295693"
+    },
+    {
+      "amount": 450,
+      "category": "Food",
+      "date": "2026-04-05",
+      "notes": "Team Lunch @ Olive",
+      "location": "Bandra",
+      "_id": "1775384733849"
+    },
+    {
+      "amount": 120,
+      "category": "Transport",
+      "date": "2026-04-05",
+      "notes": "Uber to Office",
+      "location": "Mumbai",
+      "_id": "1775384733850"
+    },
+    {
+      "amount": 899,
+      "category": "Entertainment",
+      "date": "2026-04-05",
+      "notes": "Netflix Annual",
+      "location": "Netflix.com",
+      "_id": "1775384733851"
+    },
+    {
+      "amount": 2100,
+      "category": "Shopping",
+      "date": "2026-04-04",
+      "notes": "Mechanical Keyboard",
+      "location": "Amazon",
+      "_id": "1775384733852"
+    },
+    {
+      "amount": 67,
+      "category": "Bills",
+      "date": "2026-04-05",
+      "notes": "Medicine",
+      "location": "Pharmacy",
+      "_id": "1775384521172"
+    },
+    {
+      "amount": 45,
+      "category": "Food",
+      "date": "2026-04-05",
+      "notes": "Coffee",
+      "location": "Starbucks",
+      "_id": "1775384733853"
+    },
+    {
+      "amount": 80,
+      "category": "Food",
+      "date": "2026-04-22",
+      "notes": "",
+      "location": "",
+      "_id": "1776849732205"
+    }
+  ],
+  "budgets": [
+    {
+      "month": "2026-04",
+      "monthlyLimit": 10000,
+      "categoryLimits": {
+        "Food": 3000,
+        "Transport": 1500,
+        "Shopping": 2500,
+        "Bills": 2000,
+        "Entertainment": 1000
+      },
+      "_id": "1775247247999",
+      "dailyLimit": 150
+    },
+    {
+      "monthlyLimit": 5000,
+      "month": "2026-05",
+      "categoryLimits": {
+        "Food": 2000,
+        "Transport": 1000,
+        "Shopping": 1000,
+        "Bills": 500,
+        "Others": 500
+      },
+      "_id": "1779388063691",
+      "amount": 0,
+      "date": "2026-05-21T18:27:43.691Z"
+    }
+  ],
+  "recurring": [],
+  "incomes": [
+    {
+      "amount": 25000,
+      "source": "Salary",
+      "date": "2026-04-01",
+      "_id": "1775332274207"
+    },
+    {
+      "amount": 5000,
+      "source": "Side Hustle",
+      "date": "2026-04-04",
+      "_id": "1775332285816"
+    }
+  ],
+  "goals": [],
+  "subscriptions": [],
+  "groupSplits": [],
+  "security": []
+}

@@ -1,0 +1,175 @@
+/* Minimal App-wide Styles */
+@import "./index.css";
+
+.counter {
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-sm);
+  margin-bottom: 24px;
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+
+  @media (max-width: 1024px) {
+    padding: 2rem 1.5rem;
+    gap: 1.5rem;
+  }
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border-color);
+  text-align: left;
+  background: var(--bg-surface);
+
+  & > div {
+    flex: 1 1 0;
+    padding: 2.5rem;
+    @media (max-width: 1024px) {
+      padding: 1.5rem;
+    }
+  }
+
+  .icon {
+    margin-bottom: 1rem;
+    width: 20px;
+    height: 20px;
+    color: var(--text-secondary);
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#docs {
+  border-right: 1px solid var(--border-color);
+
+  @media (max-width: 1024px) {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+}
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 0.75rem;
+  margin: 2rem 0 0;
+
+  .logo {
+    height: 16px;
+    opacity: 0.8;
+  }
+
+  a {
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover {
+      background-color: var(--bg-primary);
+      border-color: var(--border-hover);
+    }
+    
+    .button-icon {
+      height: 16px;
+      width: 16px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    li {
+      flex: 1 1 calc(50% - 0.5rem);
+    }
+
+    a {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+}
+
+#spacer {
+  height: 64px;
+  border-top: 1px solid var(--border-color);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    border: 4px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border-color);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border-color);
+  }
+}
+
+/* Redesigning hero section to be minimal */
+.hero {
+  position: relative;
+  padding: 4rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  .base {
+    width: 120px;
+    opacity: 0.1; /* Very subtle */
+    position: relative;
+    z-index: 0;
+  }
+
+  .framework,
+  .vite {
+    position: absolute;
+    height: 40px;
+    width: auto;
+    z-index: 10;
+  }
+  
+  /* Remove old rotation transforms for 'Editorial' look */
+  .framework {
+     top: 10px;
+     left: -20px;
+  }
+  .vite {
+     bottom: 10px;
+     right: -20px;
+  }
+}
